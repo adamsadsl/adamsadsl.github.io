@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "ads": {
+    "today": { "enabled": true, "every": 4, "minBeforeFirst": 4, "minItems": 5, "maxAds": 3 },
+    "history": { "enabled": true, "every": 4, "minBeforeFirst": 4, "minItems": 5, "maxAds": 3 },
+    "day": { "enabled": true, "every": 4, "minBeforeFirst": 4, "minItems": 5, "maxAds": 3 },
+    "bannerOnHome": false,
+    "bannerOnHistory": true,
+    "bannerOnMe": true,
+    "maxConcurrentNative": 9
+  },
+  "events": []
+}
